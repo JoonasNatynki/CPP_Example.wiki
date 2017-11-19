@@ -1,1 +1,1 @@
-Welcome to the CPP_Example wiki!
+![](https://i.imgur.com/UHEOQji.png)
